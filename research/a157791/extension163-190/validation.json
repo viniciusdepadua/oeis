@@ -1,0 +1,48 @@
+{
+  "firstN": 163,
+  "maxN": 190,
+  "new_terms": 28,
+  "value": 6,
+  "five_subsets_rejected": 63461484450,
+  "six_observers": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      68
+    ],
+    [
+      1,
+      72
+    ],
+    [
+      68,
+      1
+    ],
+    [
+      72,
+      1
+    ],
+    [
+      1,
+      11
+    ]
+  ],
+  "witness_failure_at_191": [
+    [
+      106,
+      191
+    ],
+    [
+      191,
+      106
+    ]
+  ],
+  "positive_controls_passed": true,
+  "source_sha256": {
+    "prefix_five.cpp": "e5fa600aed6e36133be56bf1e047c85d759a599373715f063a1cf3f398991adb",
+    "independent_range.cpp": "2b240e0e2ea869ea74d2776fe4627b274c7eec2ffe9dc155e15ae31dcdfaa0a8"
+  }
+}

@@ -87,3 +87,8 @@ nesse endereço é a referência para distinguir submissão de aceitação.
 A extensão de 106 a 162 foi reproduzida com duas implementações exaustivas.
 Veja [os verificadores, resultados e relatório](extension106-162/README.md).
 O resultado anterior e suas evidências permanecem documentados acima.
+
+## Extensão posterior: a(163) = 6 e termos até n=190
+
+A busca exaustiva excluiu todos os conjuntos de cinco e uma configuração
+com seis cobre até 190. Veja [a certificação completa de 163 a 190](extension163-190/README.md).
