@@ -75,3 +75,9 @@ isso não demonstra ausência em toda a literatura ou em trabalhos privados.
 O repositório usado reúne ferramentas e não é o canal oficial de edição da OEIS.
 Nada foi enviado à OEIS. O código e os resultados estão sendo propostos via GitHub. `extended_b157791.txt` é uma
 proposta local, para revisão antes de eventual submissão.
+
+## Extensão posterior até n=162
+
+A extensão de 106 a 162 foi reproduzida com duas implementações exaustivas.
+Veja [os verificadores, resultados e relatório](extension106-162/README.md).
+O resultado anterior e suas evidências permanecem documentados acima.
