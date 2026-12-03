@@ -1,7 +1,11 @@
 # Extensão candidata da OEIS A157791
 
-Resultado computacional: **a(n) = 5 para 88 ≤ n ≤ 105**, dezoito termos
-além do arquivo da OEIS consultado em 3 de dezembro de 2026, que termina em n=87.
+Resultado computacional: **a(n) = 5 para 88 ≤ n ≤ 162**, 75 termos
+além da entrada publicada consultada em 3 de dezembro de 2026, que termina em n=87.
+
+A certificação original de 88 a 105 está documentada abaixo. Para os 57 termos
+seguintes, veja [código, auditoria e resultados independentes](extension106-162/README.md).
+`extended_b157791.txt` contém a tabela consolidada até 162.
 
 A sequência pede o menor número de observadores em dois lados adjacentes de
 uma grade n×n que enxergam todos os seus pontos. Usamos coordenadas de 1 a n,
@@ -9,7 +13,7 @@ com observadores nos lados x=1 ou y=1. Um ponto é visível quando
 gcd(|x-u|, |y-v|) ≤ 1, seguindo o programa da própria entrada, que considera
 um observador como cobrindo também sua posição.
 
-## Certificação
+## Certificação original: 88 a 105
 
 O conjunto **{(1,1), (1,42), (1,44), (42,1), (44,1)}** cobre a grade 105×105,
 como conferido por `verify.py`, apenas com aritmética inteira. Como os
@@ -38,7 +42,7 @@ para n=26, reproduzindo a transição publicada.
 
 ## Reproduzir
 
-Python 3 e compilador C++17 bastam para conferir o resultado:
+Python 3 e compilador C++17 bastam para conferir a certificação original até 105:
 
 ```sh
 cd research/a157791
@@ -56,9 +60,10 @@ PY
 python3 verify.py
 ```
 
-Para explorar outras grades: `python3 solve.py 106 --seconds 60` (requer
+Para explorar outras grades: `python3 solve.py 163 --seconds 60` (requer
 NumPy e SciPy; execução original com SciPy 1.17.0). Nenhum resultado para
-n=106 é afirmado: o conjunto comum falha ali, o que não exclui outros conjuntos.
+n=163 é afirmado. A configuração da extensão posterior falha ali em
+(106,163) e (163,106), o que não exclui outros conjuntos de cinco.
 
 ## Fontes e alcance da novidade
 
@@ -73,8 +78,9 @@ As duas fontes consultadas terminam em 87. Uma busca web por `"A157791" "88"`
 não retornou resultados. A extensão é nova **em relação às tabelas consultadas**;
 isso não demonstra ausência em toda a literatura ou em trabalhos privados.
 O repositório usado reúne ferramentas e não é o canal oficial de edição da OEIS.
-Nada foi enviado à OEIS. O código e os resultados estão sendo propostos via GitHub. `extended_b157791.txt` é uma
-proposta local, para revisão antes de eventual submissão.
+A extensão inicial até 105 foi enviada à OEIS e recebeu ajustes de apresentação
+do editor. A proposta existente é https://oeis.org/draft/A157791; seu estado
+nesse endereço é a referência para distinguir submissão de aceitação.
 
 ## Extensão posterior até n=162
 
