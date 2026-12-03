@@ -1,0 +1,13 @@
+Proposed extension of A157791 (not yet submitted to OEIS)
+
+Data: append 18 copies of 5, extending the sequence from n=87 to n=105.
+
+Suggested comment:
+a(n)=5 for 88 <= n <= 105. The five points (1,1), (1,42), (1,44), (42,1), and (44,1) cover the 105 X 105 lattice and each of the smaller lattices in this range. An exhaustive search of all subsets of four of the 2n-1 permitted boundary points, separately for each n, rules out a cover with four points. The search checks 1005266649 four-point subsets in total. Visibility follows the existing program: gcd of coordinate differences <= 1, including coverage of an observer by itself.
+
+Suggested link:
+https://github.com/viniciusdepadua/oeis/tree/research/a157791-extension/research/a157791
+
+Attach extended_b157791.txt as the proposed b-file, and cite check_lower.cpp and verify.py as reproducible computational evidence.
+
+The source entry and b-file consulted ended at n=87. No claim of novelty beyond the consulted sources is made. This is a proposed extension of the existing sequence, not a new sequence. Contributor attribution should use the submitting contributor's OEIS account.
