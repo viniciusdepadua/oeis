@@ -1,0 +1,37 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux x64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "rounds": 3,
+  "total": 445145680,
+  "samplesSeconds": {
+    "original_vm": [
+      9.232391253,
+      9.460310038,
+      9.290758575
+    ],
+    "original_direct": [
+      3.546093006,
+      3.487327913,
+      3.4821107570000005
+    ],
+    "optimized": [
+      2.2565191729999996,
+      2.3330685360000003,
+      2.359572134
+    ]
+  },
+  "medianSeconds": {
+    "original_vm": 9.290758575,
+    "original_direct": 3.487327913,
+    "optimized": 2.3330685360000003
+  },
+  "speedupVsVm": 3.9822055938951633,
+  "speedupVsDirect": 1.494738735356208,
+  "sourcesSha256": {
+    "original.js": "8b378424020b4f3009dbbfdca1b316f37b375eb34e9086dc8c0cfd925e53c03e",
+    "verify.js": "ac6abb5a4790da7a07faa9fb8ef53bfe522abd156934ce01cb2b7dbe5e4ec405",
+    "run.js": "1947b1bede396a04b713e360d31fb4b026cd559d9a45cce96a907ba2345e6f28"
+  },
+  "notes": "Fresh process per sample; sequential runs in rotating order. VM baseline excludes the old repeated prefix audit; optimized includes the linear prefix audit and witness validation. No speedup is assumed on other machines."
+}

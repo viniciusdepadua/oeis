@@ -1,21 +1,18 @@
+'use strict';
+
 const fs = require('node:fs');
-const vm = require('node:vm');
 const path = require('node:path');
-const root = __dirname;
-const start=Date.now();
-const extra = `
-for (let n=firstN;n<=maxN;n++) {
- const seen=new Set();
- for(let i=0;i<n*n;i++) {
-  const [x,y]=points[i];
-  if(x<1||x>n||y<1||y>n) throw Error('Prefix outside square');
-  seen.add(x+','+y);
- }
- if(seen.size!==n*n) throw Error('Duplicate prefix point');
+const { performance } = require('node:perf_hooks');
+const { certify } = require('./verify');
+
+if (process.argv.length > 3) {
+  console.error('Usage: node run.js [output.json]');
+  process.exitCode = 2;
+} else {
+  const start = performance.now();
+  const result = certify();
+  result.seconds = (performance.now() - start) / 1000;
+  const output = process.argv[2] || path.join(__dirname, 'optimized-result.json');
+  fs.writeFileSync(output, JSON.stringify(result, null, 2) + '\n');
+  console.log(JSON.stringify({ total: result.total, prefixesVerified: result.prefixesVerified, seconds: result.seconds, output }));
 }
-({firstN,maxN,total,witness,histogram,prefixesVerified:maxN-firstN+1});
-`;
-const result=vm.runInNewContext(fs.readFileSync(path.join(root,'original.js'),'utf8')+extra,{console});
-result.seconds=(Date.now()-start)/1000;
-fs.writeFileSync(path.join(root,'js-result.json'),JSON.stringify(result,null,2)+'\n');
-console.log({prefixesVerified:result.prefixesVerified,seconds:result.seconds});
