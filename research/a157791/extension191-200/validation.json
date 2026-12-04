@@ -1,0 +1,46 @@
+{
+  "firstN": 191,
+  "maxN": 200,
+  "new_terms": 10,
+  "value": 6,
+  "witness": [
+    [
+      1,
+      2
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      45,
+      1
+    ],
+    [
+      48,
+      1
+    ],
+    [
+      82,
+      1
+    ]
+  ],
+  "next_square_hidden_points": [
+    [
+      201,
+      106
+    ]
+  ],
+  "base_subsets_per_implementation": 66900393631,
+  "new_subsets_per_implementation": 15277973948,
+  "total_certified_subsets_per_implementation": 82178367579,
+  "source_sha256": {
+    "prefix_five.cpp": "76f8864ec673a158d3379930b63f88771be7ff33e8e15c70af17dd4c4cb53470",
+    "independent_range.cpp": "7e6cfc37d4f7205e926e2770f99f26a2a52fbbb0395b79fab9ddc81fc5bfae8c",
+    "search_six.cpp": "f902ef07538dc75acbdffb576987bff176ce2bebdcd50839d2f64c5f23941e49"
+  }
+}

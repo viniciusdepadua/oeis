@@ -1,0 +1,37 @@
+{
+  "n": 220,
+  "value": 7,
+  "seven_observers": [
+    [
+      1,
+      2
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      45,
+      1
+    ],
+    [
+      48,
+      1
+    ],
+    [
+      82,
+      1
+    ],
+    [
+      1,
+      7
+    ]
+  ],
+  "anchored_subsets_enumerated": 261086142499,
+  "source_sha256": "f902ef07538dc75acbdffb576987bff176ce2bebdcd50839d2f64c5f23941e49",
+  "note": "Six-observer lower bound uses the anchored enumeration and reflection argument in README.md; it was not rerun with a separate exhaustive implementation."
+}

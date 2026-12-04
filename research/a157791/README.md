@@ -94,3 +94,14 @@ O resultado anterior e suas evidências permanecem documentados acima.
 
 A busca exaustiva excluiu todos os conjuntos de cinco e uma configuração
 com seis cobre até 190. Veja [a certificação completa de 163 a 190](extension163-190/README.md).
+
+## Extensão posterior: seis observadores até n=200
+
+Uma configuração assimétrica sem o canto cobre até 200. A exclusão de cinco
+foi reproduzida por duas implementações. Veja [a extensão de 191 a 200](extension191-200/README.md).
+
+## Termo isolado: a(220) = 7
+
+A busca ancorada e a reflexão excluíram seis observadores em 220, e sete
+foram verificados por MDC. Veja [o certificado do termo 220](term220/README.md).
+Os termos 201 a 219 não foram determinados aqui.
