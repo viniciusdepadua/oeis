@@ -7,6 +7,7 @@
 #include <numeric>
 #include <vector>
 
+constexpr int max_side = 231;
 using Word = uint64_t;
 using Point = std::pair<int, int>;
 bool hidden(Point p, Point o) { return std::gcd(p.first - o.first, p.second - o.second) > 1; }
@@ -15,7 +16,7 @@ int main(int argc, char **argv) {
     if (argc != 3)
         return 2;
     int lo = std::atoi(argv[1]), hi = std::atoi(argv[2]);
-    if (lo < 3 || lo > 220 || hi < 4 || hi > 220)
+    if (lo < 3 || lo > max_side || hi < 4 || hi > max_side)
         return 2;
     std::vector<Point> obs{{1, 1}};
     for (int i = 2; i <= hi; i++) {
@@ -47,8 +48,8 @@ int main(int argc, char **argv) {
                     mask[i][j / 64] |= Word(1) << (j % 64);
         // Transpose the hottest mask words so adjacent candidates are contiguous.
         constexpr int hot = 4;
-        // 2*220-1 candidates, plus padding for one SIMD batch.
-        std::array<std::array<Word, 2 * 220 + 16>, hot> head{};
+        // 2*max_side-1 candidates, plus padding for one SIMD batch.
+        std::array<std::array<Word, 2 * max_side + 16>, hot> head{};
         for (int i = anchor + 1; i < m; i++)
             for (int w = 0; w < std::min(hot, words); w++)
                 head[w][i] = mask[i][w];

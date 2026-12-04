@@ -1,13 +1,8 @@
 # Extensão candidata da OEIS A157791
 
-Resultados computacionais: **a(n) = 5 para 88 ≤ n ≤ 162** e
-**a(n) = 6 para 163 ≤ n ≤ 190**, totalizando 103 termos além da entrada
-publicada consultada em 3 de dezembro de 2026, que termina em n=87.
+Resultados computacionais nesta branch: **a(n) = 5 para 88 ≤ n ≤ 162**, **a(n) = 6 para 163 ≤ n ≤ 202** e **a(n) = 7 para 203 ≤ n ≤ 231**. A [tabela consolidada](extended_b157791.txt) inclui os 231 termos.
 
-A certificação original de 88 a 105 está documentada abaixo. Para os 57 termos
-seguintes, veja [código, auditoria e resultados independentes](extension106-162/README.md).
-`extended_b157791.txt` contém a tabela consolidada até 190. A transição
-**a(163)=6** está certificada por [duas enumerações exaustivas](extension163-190/README.md).
+A primeira ocorrência de sete está documentada na [certificação de 201 a 219](extension201-219/README.md). Os novos subconjuntos testemunha, a extensão de 221 a 231 e os testes de dominância, programação linear, SAT e busca de coberturas grandes estão no [relatório dos experimentos](experiments/README.md).
 
 A sequência pede o menor número de observadores em dois lados adjacentes de
 uma grade n×n que enxergam todos os seus pontos. Usamos coordenadas de 1 a n,
@@ -100,8 +95,8 @@ com seis cobre até 190. Veja [a certificação completa de 163 a 190](extension
 Uma configuração assimétrica sem o canto cobre até 200. A exclusão de cinco
 foi reproduzida por duas implementações. Veja [a extensão de 191 a 200](extension191-200/README.md).
 
-## Termo isolado: a(220) = 7
+## Certificação direta de a(220) = 7
 
 A busca ancorada e a reflexão excluíram seis observadores em 220, e sete
 foram verificados por MDC. Veja [o certificado do termo 220](term220/README.md).
-Os termos 201 a 219 não foram determinados aqui.
+A extensão posterior identificou a transição em 203 e completou o intervalo.
