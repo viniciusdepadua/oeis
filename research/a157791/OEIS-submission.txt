@@ -1,9 +1,12 @@
 Update to the existing A157791 proposal: https://oeis.org/draft/A157791
 
-The consolidated b-file contains terms 1..162. Terms 88..105 retain the original certification, and 57 additional terms a(106)..a(162) are all 5.
+The consolidated b-file contains terms 1..190. Terms 88..105 retain the original certification, and 57 additional terms a(106)..a(162) are all 5.
 
-The new witness is (1,1), (1,68), (1,72), (68,1), (72,1). Independent JavaScript and C++ enumerations exclude all 445145680 four-observer subsets, using the grid of side max(106,maxCoord(Q)) for each quartet Q. Their full 57-entry histograms agree. No value for a(163) is asserted.
+The new witness is (1,1), (1,68), (1,72), (68,1), (72,1). Independent JavaScript and C++ enumerations exclude all 445145680 four-observer subsets, using the grid of side max(106,maxCoord(Q)) for each quartet Q. Their full 57-entry histograms agree. The later certificate determines a(163)=6.
 
+Further extension: a(n)=6 for 163 <= n <= 190. Add (1,11) to the preceding five observers. Two exhaustive C++ verifiers independently reject all 63461484450 five-subsets, with identical histograms in all 28 sizes. No value for a(191) is asserted.
+
+Six-observer evidence: extension163-190/README.md
 English summary: SUMMARY.md
 New reproducible evidence: extension106-162/README.md
 Audit: extension106-162/AUDIT.md

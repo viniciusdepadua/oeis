@@ -1,11 +1,13 @@
 # Extensão candidata da OEIS A157791
 
-Resultado computacional: **a(n) = 5 para 88 ≤ n ≤ 162**, 75 termos
-além da entrada publicada consultada em 3 de dezembro de 2026, que termina em n=87.
+Resultados computacionais: **a(n) = 5 para 88 ≤ n ≤ 162** e
+**a(n) = 6 para 163 ≤ n ≤ 190**, totalizando 103 termos além da entrada
+publicada consultada em 3 de dezembro de 2026, que termina em n=87.
 
 A certificação original de 88 a 105 está documentada abaixo. Para os 57 termos
 seguintes, veja [código, auditoria e resultados independentes](extension106-162/README.md).
-`extended_b157791.txt` contém a tabela consolidada até 162.
+`extended_b157791.txt` contém a tabela consolidada até 190. A transição
+**a(163)=6** está certificada por [duas enumerações exaustivas](extension163-190/README.md).
 
 A sequência pede o menor número de observadores em dois lados adjacentes de
 uma grade n×n que enxergam todos os seus pontos. Usamos coordenadas de 1 a n,
@@ -60,10 +62,10 @@ PY
 python3 verify.py
 ```
 
-Para explorar outras grades: `python3 solve.py 163 --seconds 60` (requer
+Para explorar outras grades: `python3 solve.py 191 --seconds 60` (requer
 NumPy e SciPy; execução original com SciPy 1.17.0). Nenhum resultado para
-n=163 é afirmado. A configuração da extensão posterior falha ali em
-(106,163) e (163,106), o que não exclui outros conjuntos de cinco.
+n=191 é afirmado. A configuração de seis observadores falha ali em
+(106,191) e (191,106), o que não exclui outros conjuntos de seis.
 
 ## Fontes e alcance da novidade
 
